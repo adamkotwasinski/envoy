@@ -130,3 +130,14 @@ mobile/*.tulsiconf-user
 mobile/tulsi-workspace
 test/extensions/dynamic_modules/test_data/rust/Cargo.lock
 .devcontainer/Dockerfile
+
+#############################
+# Adam local
+#############################
+.autotools
+.cproject
+.pydevproject
+.settings/
+ci/.bazelrc
+/ci
+logz*
