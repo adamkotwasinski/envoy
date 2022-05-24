@@ -53,7 +53,6 @@ def envoy_copts(test = False):
     posix_options = [
         "-Wall",
         "-Wextra",
-        "-Werror",
         "-Woverloaded-virtual",
         "-Wold-style-cast",
         "-Wformat",
